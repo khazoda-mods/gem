@@ -1,38 +1,28 @@
-# gradle
-
 .gradle/
+.kotlin/
 build/
 out/
 classes/
+run/
+export/
 
-# eclipse
-
-*.launch
-
-# idea
+.env
+.env.*
+!.env.example
+local.properties
 
 .idea/
 *.iml
 *.ipr
 *.iws
-
-# vscode
-
-.settings/
 .vscode/
-bin/
+.settings/
 .classpath
 .project
-
-# macos
-
-*.DS_Store
-
-# fabric
-
-run/
-
-# java
+*.launch
+bin/
+*.af~lock~
+.DS_Store
 
 hs_err_*.log
 replay_*.log
