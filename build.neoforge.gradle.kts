@@ -29,6 +29,11 @@ dependencies {
   implementation("com.khazoda:khazodacore-neoforge:${prop("deps.khazodacore")}+${sc.current.version}")
 }
 
+sourceSets.main {
+  resources.srcDir(rootProject.file("src/generated/${sc.current.version}"))
+  resources.exclude(".cache/**")
+}
+
 neoForge {
   version = prop("deps.neo_loader")
 

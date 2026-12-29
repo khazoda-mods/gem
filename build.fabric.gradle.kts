@@ -30,13 +30,25 @@ dependencies {
   implementation("com.khazoda:khazodacore-fabric:${prop("deps.khazodacore")}+${sc.current.version}")
 }
 
+fabricApi {
+  configureDataGeneration {
+    client.set(true)
+    modId.set(prop("mod.id"))
+    outputDirectory.set(rootProject.file("src/generated/${sc.current.version}"))
+  }
+}
+
+sourceSets.main {
+  resources.exclude(".cache/**")
+}
+
 loom {
   fabricModJsonPath = rootProject.file("src/main/resources/fabric.mod.json")
 
   runs.configureEach {
     displayName.set("Fabric ${name.replaceFirstChar(Char::uppercase)} - ${sc.current.version}")
     appendProjectPathToDisplayName.set(false)
-    generateRunConfig = true
+    generateRunConfig = name != "datagen"
     preferGradleTask = true
     runDirectory = rootProject.file("run/fabric/${sc.current.version}")
   }

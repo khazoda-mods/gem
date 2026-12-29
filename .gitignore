@@ -5,6 +5,7 @@ out/
 classes/
 run/
 export/
+src/generated/*/.cache/
 
 .env
 .env.*

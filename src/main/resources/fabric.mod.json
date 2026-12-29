@@ -14,7 +14,8 @@
   "icon": "${icon}",
   "environment": "*",
   "entrypoints": {
-    "main": ["com.khazoda.gem.GemFabric"]
+    "main": ["com.khazoda.gem.GemFabric"],
+    "fabric-datagen": ["com.khazoda.gem.datagen.GemDataGen"]
   },
   "mixins": ["${mixins}"],
   "depends": {

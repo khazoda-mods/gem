@@ -8,7 +8,7 @@ plugins {
   id("me.modmuss50.mod-publish-plugin") version "2.2.1" apply false
 }
 
-stonecutter active file(".sc_active_version")
+stonecutter active "26.1-fabric"
 
 stonecutter parameters {
   val loader = current.project.substringAfterLast('-')
