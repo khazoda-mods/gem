@@ -8,3 +8,8 @@ mapfile -d '' -t pngs < <(
 
 ./optimizePNGs.bat
 git --literal-pathspecs add -- "${pngs[@]}"
+
+if git diff --staged --quiet; then
+  echo "nothing to commit after compression" >&2
+  exit 1
+fi
