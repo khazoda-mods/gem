@@ -4,11 +4,13 @@ package com.khazoda.gem;
 
 import com.khazoda.core.reg.KhazRegFabric;
 import net.fabricmc.api.ModInitializer;
+import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
 
 public final class GemFabric implements ModInitializer {
   @Override
   public void onInitialize() {
-    KhazRegFabric.init(() -> GemItems.REGISTRY);
+    KhazRegFabric.init(() -> GemItems.REG);
+    CreativeModeTabEvents.modifyOutputEvent(GemItems.TAB.key()).register(GemItems::populateTab);
     Gem.init();
   }
 }
