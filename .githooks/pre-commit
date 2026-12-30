@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+set -e
+
+mapfile -d '' -t pngs < <(
+  git diff --staged --name-only --diff-filter=ACMR -z -- ':(icase)src/main/resources/assets/*.png'
+)
+(( ${#pngs[@]} )) || exit 0
+
+./optimizePNGs.bat
+git --literal-pathspecs add -- "${pngs[@]}"
