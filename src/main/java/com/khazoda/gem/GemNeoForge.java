@@ -9,10 +9,10 @@ import net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent;
 @Mod(Gem.MOD_ID)
 public final class GemNeoForge {
   public GemNeoForge(IEventBus modBus) {
-    KhazRegNeoForge.init(modBus, () -> GemItems.REG);
+    KhazRegNeoForge.init(modBus, () -> GemRegistry.REG);
     modBus.addListener((BuildCreativeModeTabContentsEvent event) -> {
-      if (GemItems.TAB.key().equals(event.getTabKey())) {
-        GemItems.populateTab(event);
+      if (GemRegistry.TAB.key().equals(event.getTabKey())) {
+        GemRegistry.populateTab(event);
       }
     });
     Gem.init();

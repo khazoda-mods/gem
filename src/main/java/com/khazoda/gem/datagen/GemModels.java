@@ -2,7 +2,7 @@ package com.khazoda.gem.datagen;
 
 //? if fabric {
 
-import com.khazoda.gem.GemItems;
+import com.khazoda.gem.GemRegistry;
 import net.fabricmc.fabric.api.client.datagen.v1.provider.FabricModelProvider;
 import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
 import net.minecraft.client.data.models.BlockModelGenerators;
@@ -21,8 +21,10 @@ final class GemModels extends FabricModelProvider {
 
   @Override
   public void generateItemModels(ItemModelGenerators items) {
-    for (var gem : GemItems.ROUGH_GEMS) {
-      items.generateFlatItem(gem.get(), ModelTemplates.FLAT_ITEM);
+    for (var gem : GemRegistry.GEMS) {
+      items.generateFlatItem(gem.rough().get(), ModelTemplates.FLAT_ITEM);
+      // todo: change this to polished textures when made
+      items.generateFlatItem(gem.polished().get(), gem.rough().get(), ModelTemplates.FLAT_ITEM);
     }
   }
 }

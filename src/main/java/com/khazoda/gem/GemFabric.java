@@ -9,8 +9,8 @@ import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
 public final class GemFabric implements ModInitializer {
   @Override
   public void onInitialize() {
-    KhazRegFabric.init(() -> GemItems.REG);
-    CreativeModeTabEvents.modifyOutputEvent(GemItems.TAB.key()).register(GemItems::populateTab);
+    KhazRegFabric.init(() -> GemRegistry.REG);
+    CreativeModeTabEvents.modifyOutputEvent(GemRegistry.TAB.key()).register(GemRegistry::populateTab);
     Gem.init();
   }
 }
