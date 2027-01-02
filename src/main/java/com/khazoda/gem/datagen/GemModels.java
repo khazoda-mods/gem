@@ -16,7 +16,7 @@ final class GemModels extends FabricModelProvider {
 
   @Override
   public void generateBlockStateModels(BlockModelGenerators blocks) {
-
+    GemRegistry.ORE_BLOCKS.forEach(block -> blocks.createTrivialCube(block.get()));
   }
 
   @Override

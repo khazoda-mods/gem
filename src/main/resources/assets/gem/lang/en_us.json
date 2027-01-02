@@ -11,5 +11,13 @@
   "item.gem.sapphire_polished": "Polished Sapphire",
   "item.gem.tigerseye_polished": "Polished Tiger's Eye",
   "item.gem.malachite_polished": "Polished Malachite",
-  "item.gem.jade_polished": "Polished Jade"
+  "item.gem.jade_polished": "Polished Jade",
+  "block.gem.onyx_deepslate_ore": "Deepslate Onyx Ore",
+  "block.gem.opal_ore": "Opal Ore",
+  "block.gem.opal_deepslate_ore": "Deepslate Opal Ore",
+  "block.gem.sapphire_ore": "Sapphire Ore",
+  "block.gem.tigerseye_ore": "Tiger's Eye Ore",
+  "block.gem.malachite_ore": "Malachite Ore",
+  "block.gem.malachite_deepslate_ore": "Deepslate Malachite Ore",
+  "block.gem.jade_deepslate_ore": "Deepslate Jade Ore"
 }
