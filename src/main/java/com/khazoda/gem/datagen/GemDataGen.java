@@ -12,6 +12,7 @@ public final class GemDataGen implements DataGeneratorEntrypoint {
     pack.addProvider(GemModels::new);
     pack.addProvider(GemBlockLoot::new);
     pack.addProvider(GemBlockTags::new);
+    pack.addProvider(GemBiomeTags::new);
   }
 }
 //?}
