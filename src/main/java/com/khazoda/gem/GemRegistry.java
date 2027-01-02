@@ -7,6 +7,7 @@ import com.khazoda.gem.GemType.Ore;
 import com.khazoda.gem.GemType.RockType;
 import com.khazoda.gem.item.PolishedGemItem;
 import com.khazoda.gem.item.RoughGemItem;
+import com.khazoda.gem.worldgen.GemOreFeature;
 import net.minecraft.core.component.DataComponentType;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.util.valueproviders.ConstantInt;
@@ -24,6 +25,10 @@ import java.util.Map;
 
 import static com.khazoda.gem.GemType.RockType.DEEPSLATE;
 import static com.khazoda.gem.GemType.RockType.STONE;
+
+//? if >=26.3 {
+/*import com.mojang.serialization.MapCodec;
+*///?}
 
 public final class GemRegistry {
   static final KhazReg REG = new KhazReg(Gem.MOD_ID);
@@ -92,6 +97,12 @@ public final class GemRegistry {
   /**
    * Ore Generation
    **/
+  //? if <26.3 {
+  public static final KhazReg.Entry<GemOreFeature.Type> ORE_FEATURE = REG.register(Registries.FEATURE, "ore", GemOreFeature.Type::new);
+  //?} else {
+  /*public static final KhazReg.Entry<MapCodec<GemOreFeature>> ORE_FEATURE = REG.register(Registries.FEATURE_TYPE, "ore", () -> GemOreFeature.CODEC);
+  *///?}
+
   private static Deposit deposit(int minY, int maxY, PlacementModifier frequency, IntProvider veinSize, RockType... rockTypes) {
     return new Deposit(minY, maxY, frequency, veinSize, List.of(rockTypes));
   }
