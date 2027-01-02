@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "gem:block/opal_in_deepslate"
+    }
+  }
+}

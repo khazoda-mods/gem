@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "gem:block/jade_in_deepslate"
+    }
+  }
+}

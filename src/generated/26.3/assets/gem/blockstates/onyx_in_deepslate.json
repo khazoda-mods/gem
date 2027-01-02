@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "gem:block/onyx_in_deepslate"
+    }
+  }
+}
