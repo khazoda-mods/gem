@@ -20,14 +20,14 @@ public record GemType(
   }
 
   public enum RockType {
-    STONE("_ore", () -> Blocks.DIAMOND_ORE),
-    DEEPSLATE("_deepslate_ore", () -> Blocks.DEEPSLATE_DIAMOND_ORE);
+    STONE("stone", () -> Blocks.DIAMOND_ORE),
+    DEEPSLATE("deepslate", () -> Blocks.DEEPSLATE_DIAMOND_ORE);
 
-    final String suffix;
+    final String id;
     final Supplier<Block> template;
 
-    RockType(String suffix, Supplier<Block> template) {
-      this.suffix = suffix;
+    RockType(String id, Supplier<Block> template) {
+      this.id = id;
       this.template = template;
     }
   }

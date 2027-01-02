@@ -66,7 +66,7 @@ public final class GemRegistry {
     .toList();
 
   private static Ore ore(String name, RockType rockType, UniformInt xp) {
-    String id = name + rockType.suffix;
+    String id = name + "_in_" + rockType.id;
     KhazReg.Entry<Block> block = REG.copyBlock(id, rockType.template, (key, properties) ->
       new DropExperienceBlock(xp, properties)
     );
